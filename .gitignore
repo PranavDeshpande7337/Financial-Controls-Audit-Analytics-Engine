@@ -1,0 +1,30 @@
+# Database (generated at runtime)
+database/audit_db.sqlite
+
+# Evidence exports (generated at runtime)
+evidence/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
